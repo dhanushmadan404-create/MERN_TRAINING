@@ -1,0 +1,11 @@
+*{
+    text-decoration: none;
+
+}
+.collection{
+    max-width:fit-content ;
+    max-height:fit-content ;
+    display: flex;
+    justify-content: space-around;
+    
+}

@@ -1,0 +1,301 @@
+
+% !npx create-react-app my-app
+
+
+
+NPX full form:
+👉 Node Package eXecute
+
+Simple meaning
+
+npx is used to run Node packages directly without installing them globally.
+
+create-react-app
+
+A tool to create a React project
+
+Sets up:
+
+React
+
+Webpack
+
+Babel
+
+Folder structure
+
+🧠 Meaning:
+
+“Create a React app setup for me”
+
+
+% web pack is convert all as web page
+
+% react basics =========================================
+
+1.JSX=javascript xclude markup luanguage\
+
+jsx is a html and js compained
+bandle .js is adapt everythings
+
+% 2.Components--------------------
+component is sames as function inside jsx 
+<name/> it is call that function  
+% 2.dummy parent is <> </>
+
+3.all thing s function Components
+
+
+% Class Component \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+
+old way
+
+in js class= 
+class is set as object And reuse 
+inside constructor is auto run and help set value 
+we should create function for start
+
+% in react 
+class name with extend react.component 
+
+output for render > return > xml
+
+
+% Prop]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+data transfer to other component 
+reverse curse technics
+
+A component call is a tag so inside that tag we can 
+create % /*Attribute*/%
+
+in our component Function create a {params} That one params contain everything so 
+
+so extract that particular attriibutes by using distructing method %same name
+
+multiple data transfer is in object form 
+
+% props in CC ///////////////////////////////////////////
+ same but get that value is by {this} reference
+
+
+%  React Developer Tools Browser Extension\\]\]\]\]\]\]\]\]
+we can understand the how many component is running inside and outside
+
+
+5.% conditional rendering
+% ternary op/
+  if value is not preset use ternary operator ?:
+  {condition ? true : false}
+  we can store condition is true or false
+
+% and op &&
+{true && true} false auto vanish
+
+% 6. list
+just store value in list then use map method 
+
+ {list.map((list)=><li><Lol data={list}/></li>)}
+
+    %   list key
+    key is need for every element 
+    give key attributes
+
+
+% 7.inline css styling
+ same thing but <h1 style={}it's variable space  {{}it's css space} give in object formate in camal case>
+ or store it in variable then refer it
+   
+
+    separate css file
+    two file 
+    1. style.css is in react understand it whole body
+    2./style.module.css is in react understand it specific use {its store as key value}
+
+% /7.React State
+
+useState is give content as use state by distructing method [var1,var2]
+var1 is contain value 
+var2 is change value  
+
+% multi state is same multiple use state
+
+% .8/ state with object
+multi state by using one state 
+
+same in object way
+
+const[var1,var2]=usestate(
+    {
+        color:'red'
+        name:'water'
+    }
+)
+we can use it as var1.color
+var1.name
+
+% update mul state  in object
+
+in var2
+var2(previous=>{
+  return {...previous,3}
+})
+
+
+
+% hook 2 useEffect
+it's used for when you change one things parallel change will happen
+% Dependency array	When useEffect runs
+[]	Once (on page load)
+[value]	On load + when value changes
+No array	On every render
+% benefit is call function
+
+    useEffect(()=>{
+        console.log('screen rendered')
+        Mark()
+
+    },[count])
+
+    % diff way use/
+% hook 3 useContext 
+it's like local storage 
+
+export const value = createContext();
+
+const name = "you are the winner";
+
+function ProductA() {
+  return (
+    <div>
+      <h1>Hi This question answer will show in productC</h1>
+
+      <value.Provider value={name}>
+        <h1 className="text-red-500">Loading...</h1>
+        <Name />
+      </value.Provider>
+    </div>)}
+
+% import
+import { useContext } from "react";
+import { value } from "./UseContext";   // ✅ named import
+
+function Name() {
+  const Aim = useContext(value);         // ✅ inside component
+
+  return <h3>Answer is {Aim}</h3>;
+}
+
+
+% Useref :
+Alternative version for usestate only one var edit is var.current 
+
+% Controlled and uncontrolled component 
+1. useState to the data for validation and fetch controlled 
+2.useRef it's just show the value directly uncontrolled
+
+% a.Set time out output is after specific time
+setTimeout(() => {
+  // code
+}, delay);
+
+% b.output again and again after specific time/ 
+setInterval(() => {
+  // code
+}, delay);
+
+% c.Mounted      // when component loads
+Unmounted    // when component is removed
+
+clearinterval and cleartimeout it's when page is unmount repetitive action stop 
+
+% d.With Formik + Yup:
+% formik
+Less code
+
+Clean validation
+% yup:
+Yup.string().required("Name is required")
+
+.min(3, "Minimum 3 characters")
+.max(10, "Maximum 10 characters")
+
+.matches(/^[A-Za-z]+$/, "Only letters allowed")
+
+.email("Invalid email")
+
+.oneOf(["male", "female"])
+
+ .oneOf([Yup.ref("password")], "Passwords must match")
+
+ .date() or .date().max(new Date(), "Future date not allowed")
+% Professional approach
+
+% 9/ form
+    % get value
+     input --  onChange =((e)=>{set(e.target.value)})
+
+    %  submit
+    form attributes onSubmit event
+
+
+% on hover input  
+
+by value so value is concurare the input
+
+
+% react router dom
+<BrowserRouter>==>“BrowserRouter is the root-level router that listens to URL changes and controls navigation without refreshing the page.”
+  <Routes>=act as container for route
+    <Route path="" element={} />path is a condition for url element is result
+  </Routes>
+</BrowserRouter>
+
+
+by power is browerRouter ,routes , route, 
+
+link ==><link to ="url">name</>
+
+
+% dynamic router
+
+ in route path=".profile/:username"
+
+ you need to get data from url is useParams
+
+
+Nested routes (route kulla route)
+
+
+<Route path="/dashboard" element={<Dashboard />}>
+  <Route path="profile" element={<Profile />} />
+</Route>
+
+
+% <Route path="*" element={<NotFound />} />
+
+
+% Active link highlight
+
+👉 Current page highlight aagum
+
+<NavLink to="/home">Home</NavLink>
+
+.active {
+  color: blue;
+}
+
+% 9️⃣ URL query parameters handle panna
+
+👉 Search, filter use cases
+
+/products?category=mobile
+
+const [searchParams] = useSearchParams();
+
+
+% 1️⃣2️⃣ Browser history manage panna
+
+👉 Back / forward behaviour control
+
+navigate(-1); // back
+navigate(1);  // forward

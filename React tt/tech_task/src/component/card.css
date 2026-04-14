@@ -1,0 +1,30 @@
+.Card{
+    width: 200px;
+    height: fit-content;
+    border: black groove 5px; 
+    background-color: aliceblue;
+    border-radius: 20px;
+ text-align: center;
+ box-sizing: border-box;
+}
+.Card img{
+    width: 180px;
+    margin: 5px;
+    height: 100px;
+    padding: 10px;
+     box-sizing: border-box;
+
+    border-radius: 20px;
+    border: black groove 5px;
+} 
+.Main {
+    display: flex;
+    justify-content: space-between;
+}
+.button{
+    padding: 10px;
+    clip-path: circle(30%);
+    background-color: rgb(0, 0, 0);
+    color: white;
+    align-self:center ;
+}

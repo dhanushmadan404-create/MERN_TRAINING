@@ -1,0 +1,38 @@
+.box {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center; /* center everything horizontally */
+    /* background-color: black; */
+    padding: 20px;
+}
+
+.board {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around; /* evenly space the lights */
+    align-items: center;
+    background-color: gray;
+    width: 120px; /* narrower than before for better proportions */
+    height: 360px;
+    border: 2px solid black;
+    border-radius: 10px; /* rounded corners for traffic light */
+    padding: 10px 0;
+}
+
+.signal {
+    width: 80px;
+    height: 80px;
+    /* background-color: aliceblue; */
+    border-radius: 50%; /* perfect circle */
+    margin: 10px 0; /* spacing between signals */
+    box-shadow: 0 0 10px #000; /* subtle shadow for depth */
+}
+
+.stick {
+    width: 20px;
+    height: 200px;
+    background-color: rgb(255, 255, 255);
+    margin-top: 10px;
+    border-radius: 5px;
+}

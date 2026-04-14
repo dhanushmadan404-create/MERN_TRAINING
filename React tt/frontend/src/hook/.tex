@@ -1,0 +1,29 @@
+% it's auto call every after a second 
+setInterval(function() {element.innerHTML += "Hello"}, 1000);
+
+% one time
+ setTimeout(myGreeting, 5000);
+% tailwind
+ npm install tailwindcss @tailwindvite
+
+ vite.config
+ import tailwind 
+ ,tailwindcss
+
+ ext:doc and intellisence
+
+
+
+% props drilling 
+
+% useContext
+const UserContext = createContext();
+👉 This creates a Context box.
+Think of it like a global data pipe 📦 that can send data to any child component without props.
+
+<UserContext.Provider value={user}>
+👉 This is the supplier of data.
+Whatever you put inside value={...} will be shared to all child components.
+
+
+so we can transfer this data to anywhere

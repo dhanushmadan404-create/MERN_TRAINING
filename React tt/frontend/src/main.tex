@@ -1,0 +1,167 @@
+ axios
+            .get("https://jsonplaceholder.typicode.com//posts")
+            .then((response) => {
+                setData(response.data);
+                setLoading(false);
+            })
+            .catch((err) => {
+                setError(err.message);
+                setLoading(false);
+            });
+// this get method
+//! axios is supporte in both brower and node js environment
+
+// this is post method
+
+  // Make POST request to send data
+        axios
+            .post("https://jsonplaceholder.typicode.com//posts", { title,
+            body, userId })
+            .then((response) => {
+                setResponseMessage("Post created successfully!");
+            })
+            .catch((err) => {
+                setResponseMessage("Error creating post");
+            });
+
+// lazy loading in react
+// Lazy loading is a technique in React that allows you to load components only when they are needed, rather than loading them all 
+// at once when the application starts. This can help improve the initial load time of your application by reducing the size of the
+//  JavaScript bundle that needs to be downloaded and parsed by the browser.
+
+% const MyComponent = React.lazy(() => import('./MyComponent'));
+
+
+import { Suspense } from "react";
+
+<Suspense fallback={<h2>Loading...</h2>}>
+  <About />
+</Suspense>
+
+
+
+//? This tells React not to load MyComponent until it gets rendered.
+
+// ? React splits that component into a separate bundle so your main bundle stays smaller
+
+// ! fragment is used to avoid adding extra nodes to the DOM
+  <React.Fragment key={item.id}>
+    <h1>{item.title}</h1>
+    <p>{item.body}</p>
+  </React.Fragment>
+
+
+// 🧠 What is Material UI?
+
+Material UI (MUI) is a React UI component library based on Google’s Material Design system.
+It provides ready‑made, styled components like buttons, cards, forms, modals, navbars, etc., so you don’t have to write the CSS and styling yourself.
+
+step1:
+% ? npm install @mui/material @emotion/react @emotion/styled
+
+
+import Button from '@mui/material/Button';
+
+function App() {
+  return (
+    <Button variant="contained">
+      Click Me
+    </Button>
+  );
+}
+
+
+Buttons
+
+Inputs / TextFields
+
+Checkboxes / Radio buttons
+
+Select / Dropdowns
+
+Switches
+
+Sliders
+
+📦 Layout & Structure
+
+Grid system
+
+Box
+
+Container
+
+Stack
+
+Paper
+
+🧭 Navigation
+
+AppBar (Top navbar)
+
+Drawer (Side menu)
+
+Tabs
+
+Breadcrumbs
+
+Bottom Navigation
+
+🪟 Popups & Overlays
+
+Modal
+
+Dialog
+
+Tooltip
+
+Popover
+
+Snackbar (toast messages)
+
+📄 Data Display
+
+Tables
+
+Lists
+
+Cards
+
+Chips
+
+Avatar
+
+Badges
+
+🎛 Forms & Validation
+
+Form controls
+
+Helper text
+
+Error handling
+
+Label management
+
+🎨 Styling & Theming
+
+Dark mode / Light mode
+
+Custom themes
+
+Responsive styles
+
+Styled components
+
+Inline styling with sx prop
+
+
+% ? Usereducer
+
+useReducer(reducer, initialState, init)
+
+
+
+% ? redux
+
+

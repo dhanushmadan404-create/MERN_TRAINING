@@ -1,0 +1,21 @@
+1.first we can  do react in html how it's 
+  just get cnd link for react=used for react new js write 
+  react dom=used for brower and html work
+  babel=used for support to everything
+
+  in html script (type=text/babel)=inside this we can write react code 
+
+2.  in react function name is component  
+
+3.particular div should connect we need createRoot it's from reactDOM
+inside div==then create root connect the particular div by id 
+render =render → convert → display
+
+JSX mean js xml XML is a language used to store and transport data.
+
+
+createRoot inside reactDoom
+
+render 
+
+“CDN stands for Content Delivery Network.”

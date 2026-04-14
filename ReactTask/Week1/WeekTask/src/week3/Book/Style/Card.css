@@ -1,0 +1,48 @@
+.CardContainer {
+  width: 280px;
+  border: 2px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 15px;
+  background-color: white;
+}
+
+.CardContainer img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.Title {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.CardContainer p {
+  padding: 10px;
+  font-size: 14px;
+  text-align: left;
+}
+
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+
+.btn-group button {
+  flex: 1;
+  margin: 5px;
+  height: 100px;
+  width: 100px;  
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+.btn-group button:hover {
+  background-color: black;
+  color: white;
+}

@@ -1,0 +1,72 @@
+>use DB_name
+
+% It's Create table or use the table
+
+DB_name>db.createCollection("Col_name")
+
+% It's More like to create file or table Name 
+
+DB_name>Db.Col_name.drop()
+
+% It's delete the collection
+
+Db_name>Db.DropDatabase()
+
+% It's delete the DATABASE
+
+DB_Name>db.insertOne({
+    name:"Dhanush",
+    age:"21"
+})
+
+% It's create one data 
+
+DB_Name>db.insertMany({
+    name:"Dhanush",
+    age:"21"
+},
+{
+    name:"Dhanush",
+    age:"41"
+},
+{
+    name:"Dhanush",
+    age:"18"
+})
+
+% It's create Multiple Data
+
+
+DB_name>db.Col_name.find()
+
+% It;s show entire Data from this Collection
+
+
+DB_name>db.Col_name.find({age:"18"})
+% 
+{
+    name:"Dhanush",
+    age:"18"
+}
+% 
+
+% It's show given Condition in find ()
+
+DB_name>db.Col_name.Find({age:"18"},{name:true,_id:false})
+
+% ?it's show particular name value only because of condition and project
+
+
+Db_name>db.Col_name.Find().Sort({age:1})
+
+% sort as ascending
+% everything in string it's like A to Z a to z
+Db_name>db.Col_name.Find().Sort({age:-1})
+
+% sort As descending 
+
+
+Db_name>db.Col_name.Find().Sort({age:-1}).limit(2)
+
+% it's get 2 items only
+

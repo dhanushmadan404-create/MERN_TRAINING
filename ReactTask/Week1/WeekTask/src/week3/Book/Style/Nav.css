@@ -1,0 +1,17 @@
+.Nav{
+ display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px;
+  list-style-type: none;
+  position: absolute;
+  top: 0px;
+   width: 97dvw;
+    background-color: wheat;
+  color: maroon;
+}
+.Nav.black{
+  background-color: black;
+  color: white;
+}
